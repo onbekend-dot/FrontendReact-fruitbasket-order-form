@@ -2,7 +2,7 @@
 import { useState } from 'react';
 
 
-function counter() {
+function Counter() {
     const [count, setCount] = useState(0);
     const [showInfo, setShowInfo] = useState(false);
 
@@ -27,19 +27,17 @@ function counter() {
             {showInfo && <h2>Fruit toegevoegd!</h2>}
 
 
-            <button className="counter-button"
-                    style={{color: 'red', backgroundColor: 'white', height: '30px',width: '30px'}}
-                    onClick={() => {
-                        if (count > 0) {
-                            setCount(count - 1);
-                        }}
-                    }
-            > - </button>
-            <button onClick={() => setCount(0)}>reset</button>
+                        <button className="counter-button"
+                style={{color: 'red', backgroundColor: 'white', height: '30px',width: '30px'}}
+                onClick={() => {
+                    if (count > 0) {
+                        setCount(count - 1);
+                    }}
+                }
+                  > - </button>
+           <button onClick={() => setCount(0)}>reset</button>
 
-        </>
+</>
     );
 }
-
-
-export default counter;
+export default Counter;
